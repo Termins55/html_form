@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <script defer src="./assets/js/index.js"></script>
+    <link rel="stylesheet" href="./assets/css/reset.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <form action="#" method="post">
+      <!-- дозволяє розносити в верстці лейбл і інпут -->
+      <!-- <label for="first-name">Name:</label>
+      <input id="first-name" name="first-name" type="text" />
+
+      <label>
+        Name
+        <input type="text" name="first-name1" />
+      </label> -->
+
+      <!-- <fieldset>
+        <legend>String inputs</legend>
+        placeholder, pattern, minlength, maxlength -->
+
+      <!-- <label>
+          Name
+          <input
+            type="text"
+            name="first-name1"
+            placeholder="First Name"
+            minlength="2"
+            maxlength="20"
+            pattern="[A-Z][a-z]{1,19}"
+            value=""
+            autofocus
+            required
+          />
+        </label>
+        <br /> -->
+      <!-- <label>
+          Email
+          <input type="email" name="email" />
+        </label>
+        <br />
+
+        <label>
+          Password
+          <input type="password" name="passw" />
+        </label>
+        <br />
+
+        <label>
+          Url
+          <input type="Url" name="url" />
+        </label>
+        <br />
+
+        <label>
+          Phone
+          <input
+            type="tel"
+            name="tel-number"
+            autocomplete
+            placeholder="+38050000000"
+            value="+380"
+          />
+        </label>
+        <br />
+
+        <label>
+          Search
+          <input type="search" name="search-string" />
+        </label>
+        <br /> -->
+      <!-- </fieldset> -->
+
+      <fieldset>
+        <legend>Number input</legend>
+        <!-- min max step -->
+
+        <label>
+          Quantity
+          <input type="number" name="quantity" min="1" max="5" step="2" />
+        </label>
+
+        <label>
+          Volume
+          <input type="range" name="volume" min="1" max="5" step="2" />
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Data input</legend>
+        <!-- min max step -->
+        <label>
+          <span>Date:</span>
+          <input type="date" name="date" />
+        </label>
+        <br />
+        <label>
+          <span>Datetime:</span>
+          <input type="datetime-local" name="datetime" />
+        </label>
+        <br />
+        <label>
+          <span>Time:</span>
+          <input type="time" name="time" />
+        </label>
+        <br />
+        <label>
+          <span>Month:</span>
+          <input type="month" name="month" />
+        </label>
+        <br />
+        <label>
+          <span>Week:</span>
+          <input type="week" name="week" />
+        </label>
+      </fieldset>
+
+      <label>
+        File(s)
+        <input type="file" name="user-photo" multiple />
+      </label>
+      <br />
+      <label
+        >Color
+        <input type="color" name="color" />
+      </label>
+      <br />
+      <input type="hidden" name="country" value="Ukraine" />
+      <br />
+
+      <!-- <input type="button" value="Button" />
+      <input
+        type="image"
+        src="https://cdn-icons-png.flaticon.com/512/660/660619.png"
+        alt="send"
+      /> -->
+      <!-- + submit, reset -->
+
+      <fieldset>
+        <legend>Gender:</legend>
+        <label><input name="gender" type="radio" value="Male" />Male</label>
+        <label><input name="gender" type="radio" value="Female" />Female</label>
+        <label
+          ><input name="gender" type="radio" value="Other" checked />Other
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Prefs:</legend>
+        <label>
+          <input type="checkbox" name="prefs" value="pets" />Pets
+          <input type="checkbox" name="prefs" value="cars" />Cars
+          <input type="checkbox" name="prefs" value="tech" />Tech
+        </label>
+      </fieldset>
+
+      <!-- select, textarea -->
+
+      <button type="submit">Send</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
